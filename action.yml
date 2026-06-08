@@ -1,0 +1,5 @@
+name: 'setup-node-utils'
+description: 'Setup Node.js environment utilities'
+runs:
+  using: 'node20'
+  main: 'dist/index.js'

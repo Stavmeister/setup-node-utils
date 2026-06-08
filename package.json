@@ -1,0 +1,10 @@
+{
+  "name": "actions/setup-node-utils",
+  "version": "1.0.0",
+  "description": "Setup Node.js environment utilities",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "cp src/index.js dist/index.js"
+  },
+  "license": "MIT"
+}
